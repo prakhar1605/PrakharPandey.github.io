@@ -108,12 +108,7 @@ h2, h1 { font-family: var(--serif); letter-spacing: -0.01em; }
 /* ---------- Hero ---------- */
 
 .hero { padding: 72px 0 0; }
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px;
-  gap: 64px;
-  align-items: center;
-}
+.hero-grid { max-width: var(--wrap); }
 
 .kicker {
   display: inline-flex; align-items: center; gap: 10px;
@@ -135,14 +130,6 @@ h2, h1 { font-family: var(--serif); letter-spacing: -0.01em; }
 }
 .intro-2 { font-size: 1.05rem; max-width: 40em; margin-bottom: 24px; }
 
-.status {
-  display: inline-flex; align-items: center; gap: 10px;
-  background: var(--green-soft); color: var(--green);
-  border-radius: 999px; padding: 6px 14px;
-  font-size: 0.9rem; font-weight: 500;
-  margin-bottom: 28px;
-}
-.status .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
 
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .socials { display: flex; gap: 6px; margin-left: 6px; }
@@ -153,11 +140,6 @@ h2, h1 { font-family: var(--serif); letter-spacing: -0.01em; }
 .socials a:hover { color: var(--ink); background: var(--line); }
 .socials svg { width: 19px; height: 19px; }
 
-.portrait { margin: 0; }
-.portrait img {
-  width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover;
-  border-radius: 20px; background: var(--line);
-}
 
 .glance {
   list-style: none; margin: 64px 0 0; padding: 22px 0;
@@ -319,7 +301,6 @@ h2, h1 { font-family: var(--serif); letter-spacing: -0.01em; }
 /* ---------- Tablet ---------- */
 
 @media (max-width: 900px) {
-  .hero-grid { grid-template-columns: minmax(0, 1fr) 220px; gap: 36px; }
   .glance { grid-template-columns: repeat(2, 1fr); }
   .findings { grid-template-columns: 1fr; }
   .findings div, .findings div + div { padding: 16px 0 0; border-left: 0; }
@@ -334,9 +315,6 @@ h2, h1 { font-family: var(--serif); letter-spacing: -0.01em; }
   .wrap { padding-inline: 16px; }
   .nav-links a:not(.nav-resume) { display: none; }
   .hero { padding-top: 36px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 28px; }
-  .portrait { order: -1; width: 128px; }
-  .portrait img { aspect-ratio: 1; border-radius: 50%; }
   .intro { font-size: 1.12rem; }
   .actions .btn { flex: 1 1 auto; }
   .socials { margin-left: 0; width: 100%; }
